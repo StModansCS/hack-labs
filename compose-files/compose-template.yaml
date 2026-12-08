@@ -1,6 +1,6 @@
 services:
     hacklabXXXX_kali:
-        image: stmodanscs/kali-2023.1
+        image: stmodanscs/kali
         container_name: hacklabXXXX_kali
         entrypoint: /entrypoint.sh
         environment:
@@ -52,6 +52,7 @@ services:
 networks:
     hacklabXXXX_net:
         name: hacklabXXXX_net
+## Remove these comments. connect via edge instead!
 #        driver_opts:
 #            com.docker.network.bridge.inhibit_ipv4: "true"
         internal: true
